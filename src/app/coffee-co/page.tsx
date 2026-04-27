@@ -33,7 +33,7 @@ const products = [
     origin: "Yirgacheffe Region",
     notes: "Floral, Bergamot, Lemon",
     price: 22,
-    image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=600&fit=crop",
+    image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=600&fit=crop",
     badge: "Limited",
   },
   {
@@ -41,7 +41,7 @@ const products = [
     origin: "Brazil & Guatemala",
     notes: "Nutty, Cocoa, Honey",
     price: 18,
-    image: "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&h=600&fit=crop",
+    image: "https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&h=600&fit=crop",
     badge: null,
   },
   {
@@ -49,7 +49,7 @@ const products = [
     origin: "Peru",
     notes: "Smooth, Mild, Sweet",
     price: 17,
-    image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=600&fit=crop",
+    image: "https://images.unsplash.com/photo-1512568400610-62da28bc8a13?w=600&h=600&fit=crop",
     badge: "New",
   },
 ];
@@ -59,7 +59,7 @@ const brewingMethods = [
     title: "Pour Over",
     time: "3-4 min",
     desc: "Clean, nuanced flavors",
-    image: "https://images.unsplash.com/photo-1544787299-1f394e7c3e0a?w=500&h=600&fit=crop",
+    image: "https://images.unsplash.com/photo-1541167758940-c7b2079a7716?w=500&h=600&fit=crop",
   },
   {
     title: "French Press",
@@ -71,7 +71,7 @@ const brewingMethods = [
     title: "Espresso",
     time: "25-30 sec",
     desc: "Intense, concentrated",
-    image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&h=600&fit=crop",
+    image: "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=500&h=600&fit=crop",
   },
 ];
 

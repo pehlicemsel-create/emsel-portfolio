@@ -32,7 +32,7 @@ const classes = [
     type: "Cardio",
     duration: "45 min",
     level: "Intermediate",
-    image: "https://images.unsplash.com/photo-1552674605-5d28c4e1902c?w=500&h=600&fit=crop",
+    image: "https://images.unsplash.com/photo-1596727147705-54a9d0c20963?w=500&h=600&fit=crop",
   },
   {
     name: "Strength Lab",
@@ -59,7 +59,7 @@ const trainers = [
   {
     name: "Sarah Williams",
     specialty: "Yoga & Mobility",
-    image: "https://images.unsplash.com/photo-1594381898411-840b968460bc?w=400&h=500&fit=crop",
+    image: "https://images.unsplash.com/photo-1518611011031-7d681f993040?w=400&h=500&fit=crop",
   },
   {
     name: "Jordan Blake",

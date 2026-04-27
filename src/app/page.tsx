@@ -212,7 +212,7 @@ export default function Home() {
               className="flex flex-wrap gap-4"
             >
               <motion.a
-                href="#work"
+                href="/work"
                 whileHover={{ scale: 1.05, y: -2 }}
                 whileTap={{ scale: 0.95 }}
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white text-black font-medium hover:bg-zinc-200 transition-colors shadow-lg shadow-white/10"

@@ -209,7 +209,7 @@ export default function ContactPage() {
 
               {/* Email */}
               <motion.a
-                href="mailto:hello@example.com"
+                href="mailto:pehlicemsel@gmail.com"
                 whileHover={{ x: 8 }}
                 className="flex items-center gap-4 p-6 rounded-xl bg-zinc-900/50 border border-zinc-800 hover:border-purple-500/50 transition-colors group"
               >
@@ -218,7 +218,7 @@ export default function ContactPage() {
                 </div>
                 <div className="flex-1">
                   <h3 className="font-semibold mb-1">Email</h3>
-                  <p className="text-sm text-zinc-400">hello@example.com</p>
+                  <p className="text-sm text-zinc-400">pehlicemsel@gmail.com</p>
                 </div>
                 <ArrowUpRight className="w-5 h-5 text-zinc-500 group-hover:text-purple-400 transition-colors" />
               </motion.a>
